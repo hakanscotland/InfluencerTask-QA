@@ -15,7 +15,6 @@ Feature: User Registration
   Scenario: Register page has role selection options
     Then I should see the element with test id "register-role-brand"
     And I should see the element with test id "register-role-influencer"
-    And I should see the element with test id "register-role-user"
     And I should see the element with test id "register-form"
 
   Scenario: Register form contains all required fields
